@@ -7,9 +7,9 @@ window.WWW_CONFIG = {
   businessName: "Wild West Websites",
   location: "Denver, Colorado",
   phoneDisplay: "[Your phone number]",
-  phoneLink: "+13035550123", // Replace with your real number; digits only after the +.
-  email: "[your-email@example.com]", // Replace with your real business email.
-  emailLink: "your-email@example.com", // Replace with the same real email address.
+  phoneLink: "+12243376884", // Replace with your real number; digits only after the +.
+  email: "[mblawat10@gmail.com]", // Replace with your real business email.
+  emailLink: "mblawat10@gmail.com", // Replace with the same real email address.
   setupPrice: "$899",
   monthlyPrice: "$99"
 };
