@@ -206,7 +206,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 .portrait-caption { position: absolute; right: 13px; bottom: 13px; left: 13px; padding: 13px 15px; border-radius: 10px; background: rgba(255,253,248,.92); color: var(--muted); font-size: .73rem; text-align: center; }
 .about-copy p { color: var(--muted); line-height: 1.9; }
-.about-copy p:first-of-type { margin-top: 22px; color: #3f4b45; font-size: 1.06rem; }
+.about-copy p:first-of-type {
+  margin-top: 22px;
+}
 .values-section { background: var(--cream); }
 .values-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
 .value-card { padding: 26px 28px; border-top: 2px solid var(--clay); background: rgba(255,253,248,.75); }
