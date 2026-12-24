@@ -10,6 +10,6 @@ window.WWW_CONFIG = {
   phoneLink: "+12243376884", // Replace with your real number; digits only after the +.
   email: "mblawat10@gmail.com", // Replace with your real business email.
   emailLink: "mblawat10@gmail.com", // Replace with the same real email address.
-  setupPrice: "$899",
-  monthlyPrice: "$99"
+  setupPrice: "$1,000",
+  monthlyPrice: "$100"
 };
